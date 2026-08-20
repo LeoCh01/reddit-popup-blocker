@@ -1,5 +1,8 @@
-A Chrome extension that blocks the "Join" popup that appears on Reddit after ~30 seconds.
+A Chrome extension that blocks the "Join" popup when browsing Reddit while not logged in. (shows up after ~30s)
 
-extension: (uploading to chrome store, pending review)
+- removes popup
+- re-enables scroll
+
+extension link: (uploading to chrome store, pending review)
 
 ![IMAGE](example.jpg)
