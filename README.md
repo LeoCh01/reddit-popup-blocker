@@ -5,4 +5,6 @@ A Chrome extension that blocks the "Join" popup when browsing Reddit while not l
 
 extension link: (uploading to chrome store, pending review)
 
+you can also drop the `reddit-join-popup-blocker.zip` file in `edge://extensions/` or `chrome://extensions/` in developer mode
+
 ![IMAGE](example.jpg)
